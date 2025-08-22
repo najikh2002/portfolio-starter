@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Saya</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Lewati ke Konten</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="brand">NamaSaya</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-btn">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#proyek">Proyek</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="main">
+    <section class="hero section">
+      <div class="container grid-2">
+        <div class="hero-text">
+          <h1>Halo, saya <span class="accent">Nama Anda</span></h1>
+          <p class="lead">Seorang Web Developer yang suka membangun aplikasi modern, cepat, dan elegan.</p>
+          <div class="cta">
+            <a href="#proyek" class="btn">Lihat Proyek</a>
+            <a href="#kontak" class="btn btn-ghost">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/hero.png" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Tentang Saya</h2>
+          <p>Saya memiliki pengalaman dalam membangun website responsif menggunakan teknologi modern seperti <strong>HTML, CSS, JavaScript</strong>, dan framework populer. Saya suka memecahkan masalah dan belajar hal baru.</p>
+        </div>
+        <div class="cards">
+          <div class="card">
+            <h3>Keterampilan</h3>
+            <ul class="list-inline">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Node.js</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Pengalaman</h3>
+            <p class="small muted">2+ tahun sebagai Web Developer freelance</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyek -->
+    <section id="proyek" class="section">
+      <div class="container">
+        <h2>Proyek Terbaru</h2>
+        <div class="projects">
+          <div class="project">
+            <h3>Website Portofolio</h3>
+            <p>Website personal untuk menampilkan karya dan profil.</p>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+            <a href="#" class="link">Lihat Detail →</a>
+          </div>
+          <div class="project">
+            <h3>Aplikasi Todo</h3>
+            <p>Aplikasi sederhana untuk mengelola tugas harian.</p>
+            <ul class="tags">
+              <li>React</li>
+              <li>Node.js</li>
+            </ul>
+            <a href="#" class="link">Lihat Detail →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <h2>Hubungi Saya</h2>
+        <form class="contact">
+          <label>
+            Nama
+            <input type="text" name="nama" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Pesan
+            <textarea name="pesan" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn">Kirim</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="tahun"></span> Nama Anda</p>
+      <ul class="social">
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">Twitter</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
